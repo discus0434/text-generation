@@ -4,10 +4,6 @@
   Text Generator Powered by GPT-2-JA
 </h1>
 
-<p align="center">
-  <img alt="Twitter Follow" src="https://img.shields.io/twitter/follow/_determina_?color=skyblue&style=social">
-</p>
-
 <h4 align="center">
   Easy to use scripts to fine-tune GPT-2 Japanese model with your own text, to generate sentences, and to tweet them automatically.
   <br>
